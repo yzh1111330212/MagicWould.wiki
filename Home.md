@@ -1,1 +1,1 @@
-Welcome to the MagicWould wiki!
+欢迎来到 MagicWould wiki!
